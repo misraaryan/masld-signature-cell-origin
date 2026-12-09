@@ -1,0 +1,4 @@
+signature,n_genes,n_tested,n_up_with_F,n_down_with_F,frac_up_with_F,n_direction_matches_published,n_padj05,n_padj05_up,n_padj05_down,median_log2FC_per_F,n_argmax_hepatocyte,n_weighted_hepatocyte_gt50,hepatocyte_genes,down_with_F_genes
+Govaere2020,25,24,23,1,0.9583,24,3,3,0,0.3656,2,17,AKR1B10;TYMS,HSD17B14
+Moylan2014,62,62,53,9,0.8548,53,0,0,0,0.1793,0,15,,FLRT2;LAMA2;TAGLN;ANK3;CYBRD1;PNMA1;BCL2;LBH;C12orf75
+Pantano2021,24,24,16,8,0.6667,16,0,0,0,0.0809,6,11,AL035706.1;ERVW-1;HTR2A;LINC01725;SOX5;XYLB,AL035706.1;ARL4C;IL27RA;PKM;S100A4;SOX5;TRBC2;XYLB

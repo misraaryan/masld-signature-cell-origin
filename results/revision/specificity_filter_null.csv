@@ -1,0 +1,4 @@
+signature,n_genes,n_unassigned,chol_stellate_share,expected_share,fold,null_p,genome_unassigned_frac
+Govaere2020,25,8,0.68,0.09013,7.54449,0.0001,0.6822
+Moylan2014,62,11,0.80645,0.08709,9.2596,0.0001,0.6822
+Pantano2021,24,15,0.04167,0.07303,0.57055,0.84202,0.6822

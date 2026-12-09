@@ -1,0 +1,7 @@
+cell_type,patients,n_signature_genes,rf_signature_genes_patient_auc_3rep,rf_hvg2000_patient_auc_3rep_(05),best_model_any_(05),best_auc_any_(05)
+Hepatocyte,38,83,0.8494,0.7045,RandomForest,0.7045
+Cholangiocyte,24,83,0.6519,0.4593,KNN,0.5852
+Endothelial,36,83,0.6857,0.6032,KNN,0.6603
+T/NK,29,83,0.8167,0.6667,LinearSVC,0.7111
+Kupffer/Macrophage,24,83,0.6593,0.4667,KNN,0.5556
+Stellate/Fibroblast,29,83,0.6569,0.4216,KNN,0.5735

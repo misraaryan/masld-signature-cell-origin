@@ -1,0 +1,60 @@
+GSM,title,tissue,disease_status,patient_id,liver_lobe,gender,saf_score,age,F_stage,sample_id
+GSM6112209,P70-NASH w/o cirrhosis-B-SITTA3,liver,NASH w/o cirrhosis,P70,Right,M,S2A3F3,59,3.0,B-SITTA3
+GSM6112210,P48-NASH w/o cirrhosis-B-SITTA8,liver,NASH w/o cirrhosis,P48,Right,F,S1A2F2,44,2.0,B-SITTA8
+GSM6112211,P77-NASH w/o cirrhosis-B-SITTB8,liver,NASH w/o cirrhosis,P77,Right,F,S1A3F2,62,2.0,B-SITTB8
+GSM6112212,P78-NAFLD-B-SITTC8,liver,NAFLD,P78,Right,M,S1A1F0,53,0.0,B-SITTC8
+GSM6112213,P62-NASH w/o cirrhosis-B-SITTD3,liver,NASH w/o cirrhosis,P62,Right,M,S2A3F3,60,3.0,B-SITTD3
+GSM6112214,P12-NASH with cirrhosis-B-SITTD8,liver,NASH with cirrhosis,P12,Right,F,S2A3F4,48,4.0,B-SITTD8
+GSM6112215,P22-NASH with cirrhosis-B-SITTE8,liver,NASH with cirrhosis,P22,Right,M,S1A3F4,55,4.0,B-SITTE8
+GSM6112216,P83-NASH w/o cirrhosis-B-SITTF12,liver,NASH w/o cirrhosis,P83,Right,M,S2A4F2,56,2.0,B-SITTF12
+GSM6112217,P67-NASH w/o cirrhosis-B-SITTF3,liver,NASH w/o cirrhosis,P67,Right,F,S2A2F3,67,3.0,B-SITTF3
+GSM6112218,P52-NASH w/o cirrhosis-C-SITTD9,liver,NASH w/o cirrhosis,P52,Right,M,S2A2F1,49,1.0,C-SITTD9
+GSM6112219,P53-NASH w/o cirrhosis-C-SITTE9,liver,NASH w/o cirrhosis,P53,Right,M,S2A4F3,57,3.0,C-SITTE9
+GSM6112220,P54-NASH w/o cirrhosis-C-SITTF9,liver,NASH w/o cirrhosis,P54,Right,F,S3A3F2,61,2.0,C-SITTF9
+GSM6112221,P71-NASH w/o cirrhosis-C-SITTG1,liver,NASH w/o cirrhosis,P71,Right,F,S2A4F2,32,2.0,C-SITTG1
+GSM6112222,P64-NASH w/o cirrhosis-D-SITTA6,liver,NASH w/o cirrhosis,P64,Right,F,S3A3F1,55,1.0,D-SITTA6
+GSM6112223,P6-NAFLD-D-SITTA7,liver,NAFLD,P6,Right,M,S1A1F1,57,1.0,D-SITTA7
+GSM6112224,P49-NASH w/o cirrhosis-D-SITTA9,liver,NASH w/o cirrhosis,P49,Right,F,S1A3F2,55,2.0,D-SITTA9
+GSM6112225,P50-NASH w/o cirrhosis-D-SITTB9,liver,NASH w/o cirrhosis,P50,Right,M,S3A3F2,45,2.0,D-SITTB9
+GSM6112226,P51-NAFLD-D-SITTC9,liver,NAFLD,P51,Right,M,S1A1F1,57,1.0,D-SITTC9
+GSM6112227,P68-NASH with cirrhosis-D-SITTD5,liver,NASH with cirrhosis,P68,Right,F,S1A3F4,66,4.0,D-SITTD5
+GSM6112228,P75-NASH with cirrhosis-D-SITTE5,liver,NASH with cirrhosis,P75,Right,M,S1A3F4,60,4.0,D-SITTE5
+GSM6112229,P76-NASH w/o cirrhosis-D-SITTF5,liver,NASH w/o cirrhosis,P76,Right,M,S1A3F2,55,2.0,D-SITTF5
+GSM6112230,P60-NAFLD-D-SITTG5,liver,NAFLD,P60,Right,M,S1A1F0,53,0.0,D-SITTG5
+GSM6112231,P7-NASH w/o cirrhosis-E-SITTB5,liver,NASH w/o cirrhosis,P7,Right,M,S3A4F2,47,2.0,E-SITTB5
+GSM6112232,P19-NASH w/o cirrhosis-E-SITTB6,liver,NASH w/o cirrhosis,P19,Right,M,S1A4F3,76,3.0,E-SITTB6
+GSM6112233,P8-NASH w/o cirrhosis-E-SITTC5,liver,NASH w/o cirrhosis,P8,Right,M,S2A4F3,65,3.0,E-SITTC5
+GSM6112234,P20-NASH w/o cirrhosis-E-SITTC6,liver,NASH w/o cirrhosis,P20,Right,F,S2A3F3,71,3.0,E-SITTC6
+GSM6112235,P9-NASH w/o cirrhosis-E-SITTD5,liver,NASH w/o cirrhosis,P9,Right,M,S2A2F1,50,1.0,E-SITTD5
+GSM6112236,P21-NASH w/o cirrhosis-E-SITTD6,liver,NASH w/o cirrhosis,P21,Right,M,S2A3F2,60,2.0,E-SITTD6
+GSM6112237,PHL2-Healthy control-E-SITTD9,liver,Healthy control,PHL2,Right,F,healthy control,74,,E-SITTD9
+GSM6112238,PCL103-end stage-E-SITTE9,liver,end stage,PCL103,Right,M,end stage,59,,E-SITTE9
+GSM6112239,P15-NASH w/o cirrhosis-E-SITTF5,liver,NASH w/o cirrhosis,P15,Right,M,S2A4F3,65,3.0,E-SITTF5
+GSM6112240,PCL103-end stage-E-SITTF9,liver,end stage,PCL103,Left,M,end stage,59,,E-SITTF9
+GSM6112241,P16-NASH w/o cirrhosis-E-SITTG5,liver,NASH w/o cirrhosis,P16,Right,F,S1A4F3,70,3.0,E-SITTG5
+GSM6112242,PCL103-end stage-F-SITTD3,liver,end stage,PCL103,Caudate,M,end stage,59,,F-SITTD3
+GSM6112243,P30-Healthy control-G-SITTB7,liver,Healthy control,P30,,M,S0A1F0,49,0.0,G-SITTB7
+GSM6112244,P98-Healthy control-G-SITTF7,liver,Healthy control,P98,,M,S1A1F1,57,1.0,G-SITTF7
+GSM6112245,PCL16-end stage-H-SITTB12,liver,end stage,PCL16,Right,M,end stage,63,,H-SITTB12
+GSM6112246,PCL16-end stage-H-SITTC12,liver,end stage,PCL16,Left,M,end stage,63,,H-SITTC12
+GSM6112247,PCL16-end stage-H-SITTD12,liver,end stage,PCL16,Caudate,M,end stage,63,,H-SITTD12
+GSM6112248,PCL104-end stage-I-SITTD1,liver,end stage,PCL104,Left,F,end stage,59,,I-SITTD1
+GSM6112249,PCL104-end stage-I-SITTE1,liver,end stage,PCL104,Right,F,end stage,59,,I-SITTE1
+GSM6112250,PCL104-end stage-I-SITTF1,liver,end stage,PCL104,Caudate,F,end stage,59,,I-SITTF1
+GSM6112251,P57-NASH w/o cirrhosis-SIGAA4,liver,NASH w/o cirrhosis,P57,Right,F,S2A3F2,53,2.0,SIGAA4
+GSM6112252,P11-NASH w/o cirrhosis-SIGAH11,liver,NASH w/o cirrhosis,P11,Right,M,S2A4F3,63,3.0,SIGAH11
+GSM6112253,P3-NASH w/o cirrhosis-SIGAH3,liver,NASH w/o cirrhosis,P3,Right,M,S2A3F1,56,1.0,SIGAH3
+GSM6112254,PCL18-end stage-SITTA2,liver,end stage,PCL18,Left,F,end stage,68,,SITTA2
+GSM6112255,P55-NAFLD-SITTA5,liver,NAFLD,P55,Right,M,S1A1F2,21,2.0,SITTA5
+GSM6112256,P56-NAFLD-SITTB5,liver,NAFLD,P56,Right,F,S1A1F1,47,1.0,SITTB5
+GSM6112257,PHL1-Healthy control-SITTC1,liver,Healthy control,PHL1,Right,M,healthy control,38,,SITTC1
+GSM6112258,PCL18-end stage-SITTC2,liver,end stage,PCL18,Caudate,F,end stage,68,,SITTC2
+GSM6112259,P72-NASH w/o cirrhosis-SITTC3,liver,NASH w/o cirrhosis,P72,Right,M,S2A3F3,41,3.0,SITTC3
+GSM6112260,PHL1-Healthy control-SITTD1,liver,Healthy control,PHL1,Left,M,healthy control,38,,SITTD1
+GSM6112261,P73-NASH w/o cirrhosis-SITTD3,liver,NASH w/o cirrhosis,P73,Right,F,S2A3F1,59,1.0,SITTD3
+GSM6112262,PCL17-end stage-SITTE11,liver,end stage,PCL17,Left,M,end stage,72,,SITTE11
+GSM6112263,PHL1-Healthy control-SITTE1,liver,Healthy control,PHL1,Caudate,M,healthy control,38,,SITTE1
+GSM6112264,PCL17-end stage-SITTF11,liver,end stage,PCL17,Right,M,end stage,72,,SITTF11
+GSM6112265,PCL17-end stage-SITTG11,liver,end stage,PCL17,Caudate,M,end stage,72,,SITTG11
+GSM6112266,P84-NAFLD-SITTG12,liver,NAFLD,P84,Right,M,S1A0F3,56,3.0,SITTG12
+GSM6112267,PCL18-end stage-SITTH12,liver,end stage,PCL18,Right,F,end stage,68,,SITTH12

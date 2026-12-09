@@ -1,0 +1,7 @@
+cohort,signature,breakeven_w_hepatocyte,note,atlas_nuclei_share_hepatocyte,mean_umi_share_hepatocyte
+GSE202379,Govaere2020,0.58,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.6888519134775375,0.79086185
+GSE202379,Moylan2014,0.86,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.6888519134775375,0.79086185
+GSE202379,Pantano2021,0.16,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.6888519134775375,0.79086185
+GSE244832,Govaere2020,0.62,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.5902407407407407,0.77217853
+GSE244832,Moylan2014,0.93,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.5902407407407407,0.77217853
+GSE244832,Pantano2021,0.23,hepatocyte weight (others proportional to atlas) at which hepatocyte share >= chol+stellate share (grid 0.05-0.99); NaN = never,0.5902407407407407,0.77217853

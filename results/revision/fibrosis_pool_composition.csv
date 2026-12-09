@@ -1,0 +1,9 @@
+cohort,set,argmax_chol_stellate,argmax_hepatocyte,weighted_chol_stellate,weighted_hepatocyte
+GSE202379,"fibrosis pool (top 1,000 by p (only 42 genes at padj<0.05); 1000 genes present)",0.38,0.258,0.1176,0.7144
+GSE202379,all genes (29191),0.2866,0.2543,0.094,0.7061
+GSE202379,"fibrosis pool, up with F (592)",0.5321,0.1774,0.1551,0.6739
+GSE202379,"fibrosis pool, down with F (408)",0.1593,0.375,0.0631,0.7731
+GSE244832,"fibrosis pool (top 1,000 by p (only 42 genes at padj<0.05); 880 genes present)",0.4,0.3125,0.13,0.6914
+GSE244832,all genes (24139),0.2883,0.3176,0.1134,0.6769
+GSE244832,"fibrosis pool, up with F (517)",0.5551,0.1605,0.1613,0.6464
+GSE244832,"fibrosis pool, down with F (363)",0.1791,0.5289,0.0855,0.7555

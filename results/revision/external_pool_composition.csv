@@ -1,0 +1,5 @@
+cohort,pool,n_genes,argmax_chol_stellate,argmax_hepatocyte,weighted_chol_stellate,weighted_hepatocyte
+GSE202379,padj<0.05,4783,0.295,0.2948,0.118,0.6676
+GSE202379,"padj<0.05, up with F",2463,0.449,0.1023,0.1706,0.5667
+GSE244832,padj<0.05,4667,0.3201,0.3336,0.1415,0.6354
+GSE244832,"padj<0.05, up with F",2382,0.4807,0.1243,0.1997,0.5283

@@ -1,0 +1,3 @@
+cell_type,model,n_repeats,n_perm,observed_auc,null_mean,null_sd,null_q95,n_null_ge_obs,p_perm,minutes,patient_auc_main_3rep
+Hepatocyte,RandomForest,1,150,0.6477,0.395,0.121,0.6067,3,0.0265,116.6698,0.7045
+T/NK,LinearSVC,1,150,0.6556,0.3456,0.1224,0.5617,2,0.0199,125.357,0.7111

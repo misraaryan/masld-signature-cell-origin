@@ -1,0 +1,5 @@
+set,n,min,median,max
+GSE202379 per sample (59),59,161,1313.0,4069
+GSE202379 per patient (47),47,161,1349.0,10632
+GSE202379 per staged patient (38),38,161,1296.5,3858
+"GSE244832 per sample/donor (18; capped at 3,000)",18,3000,3000.0,3000

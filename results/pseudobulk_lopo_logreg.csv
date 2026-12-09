@@ -1,0 +1,7 @@
+cell_type,patients,auc_LOPO,ci_low,ci_high
+Hepatocyte,38,0.7017,0.5138,0.8691
+Cholangiocyte,24,0.5333,0.287,0.7715
+Endothelial,36,0.5905,0.3827,0.7659
+T/NK,29,0.5944,0.3809,0.7917
+Kupffer/Macrophage,24,0.3185,0.1111,0.5627
+Stellate/Fibroblast,29,0.451,0.2547,0.6683

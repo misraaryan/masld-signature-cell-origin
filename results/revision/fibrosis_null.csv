@@ -1,0 +1,13 @@
+cohort,signature,null_pool,n_genes,n_in_pool,pool,obs_argmax_chol_stellate,null2_argmax_mean,fold_argmax,p_argmax,obs_weighted_chol_stellate,null2_weighted_mean,fold_weighted,p_weighted,sampled_with_replacement
+GSE202379,Govaere2020,"pool (all directions), 1000 genes",25,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.8,0.40021,1.99894,0.0001,0.31933,0.12321,2.59165,0.0001,False
+GSE202379,Govaere2020,"pool (up with F only), 592 genes",25,12,"top 1,000 by p (only 42 genes at padj<0.05)",0.8,0.52648,1.51953,0.0029,0.31933,0.15479,2.063,0.0001,False
+GSE202379,Moylan2014,"pool (all directions), 1000 genes",62,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.90323,0.39034,2.31394,0.0001,0.44968,0.12386,3.63061,0.0001,False
+GSE202379,Moylan2014,"pool (up with F only), 592 genes",62,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.90323,0.53133,1.69993,0.0001,0.44968,0.15855,2.83623,0.0001,False
+GSE202379,Pantano2021,"pool (all directions), 1000 genes",24,3,"top 1,000 by p (only 42 genes at padj<0.05)",0.29167,0.36735,0.79397,0.84502,0.10983,0.11698,0.93882,0.58444,False
+GSE202379,Pantano2021,"pool (up with F only), 592 genes",24,2,"top 1,000 by p (only 42 genes at padj<0.05)",0.29167,0.51292,0.56864,0.9946,0.10983,0.15443,0.71116,0.9543,False
+GSE244832,Govaere2020,"pool (all directions), 880 genes",25,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.88,0.41812,2.10468,0.0001,0.34731,0.13892,2.50005,0.0001,False
+GSE244832,Govaere2020,"pool (up with F only), 517 genes",25,12,"top 1,000 by p (only 42 genes at padj<0.05)",0.88,0.56985,1.54426,0.0013,0.34731,0.16954,2.04857,0.0002,False
+GSE244832,Moylan2014,"pool (all directions), 880 genes",61,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.93443,0.39338,2.37536,0.0001,0.526,0.13311,3.95149,0.0001,False
+GSE244832,Moylan2014,"pool (up with F only), 517 genes",61,13,"top 1,000 by p (only 42 genes at padj<0.05)",0.93443,0.56647,1.64957,0.0001,0.526,0.1626,3.2349,0.0001,False
+GSE244832,Pantano2021,"pool (all directions), 880 genes",24,3,"top 1,000 by p (only 42 genes at padj<0.05)",0.20833,0.38122,0.54649,0.9805,0.1493,0.12625,1.18263,0.17538,False
+GSE244832,Pantano2021,"pool (up with F only), 517 genes",24,2,"top 1,000 by p (only 42 genes at padj<0.05)",0.20833,0.55375,0.37623,0.9999,0.1493,0.14877,1.00358,0.46335,False

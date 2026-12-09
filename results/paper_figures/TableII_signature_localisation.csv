@@ -1,0 +1,4 @@
+Signature,Genes listed,Genes found,Top: Hepatocyte,Top: Cholangiocyte,Top: Endothelial,Top: T/NK,Top: Kupffer/Mac.,Top: Stellate/Fib.,Top: B/Plasma,Chol.+Stel. (%),Expected (%),Fold,Null p,Median specificity,Hepatocyte rho all genes (q)
+Govaere 2020,25,25,2,12,2,1,0,8,0,80.0,27.0,2.96,0.0001,0.569,0.60 (0.001)
+Moylan 2014,62,62,0,18,1,1,1,38,3,90.3,26.3,3.43,0.0001,0.665,0.44 (0.033)
+Pantano 2021,26,24,6,2,2,4,3,5,2,29.2,24.6,1.19,0.36736,0.362,0.31 (0.363)

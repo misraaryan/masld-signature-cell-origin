@@ -1,0 +1,8 @@
+Cell type,Patients,Best classifier,Patient AUC,95% CI,Nucleus balanced acc. (mean +/- SD),Nucleus macro-F1,CI excludes 0.5
+Hepatocyte,38,RandomForest,0.704,0.52-0.86,0.571 +/- 0.020,0.566,True
+Cholangiocyte,24,KNN,0.585,0.31-0.85,0.578 +/- 0.005,0.573,False
+Endothelial,36,KNN,0.66,0.47-0.83,0.511 +/- 0.024,0.488,False
+T/NK,29,LinearSVC,0.711,0.52-0.88,0.497 +/- 0.002,0.437,True
+Kupffer/Macrophage,24,KNN,0.556,0.30-0.84,0.513 +/- 0.008,0.501,False
+Stellate/Fibroblast,29,KNN,0.574,0.34-0.77,0.463 +/- 0.008,0.452,False
+B/Plasma,4,not evaluated (<10 patients with >=20 nuclei),,,,,

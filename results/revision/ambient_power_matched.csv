@@ -1,0 +1,19 @@
+signature,cell_type,patients,n_all,rho_all,p_all,n_native,note,rho_native,p_native,rand_allgenes_frac_p05,rand_allgenes_median_rho,rand_allgenes_rho_q05,rand_allgenes_rho_q95,native_rho_percentile_in_rand_allgenes,rand_nonnative_frac_p05,rand_nonnative_median_rho,rand_nonnative_rho_q05,rand_nonnative_rho_q95,native_rho_percentile_in_rand_nonnative
+Govaere2020,Hepatocyte,38,25,0.596,0.0001,2,native < 3 genes: not reported,,,,,,,,,,,,
+Govaere2020,Cholangiocyte,24,25,0.3989,0.0535,12,,0.46,0.0237,0.413,0.3833,0.2444,0.5353,0.804,0.068,0.3282,0.2689,0.4165,1.0
+Govaere2020,Endothelial,36,25,0.3749,0.0243,2,native < 3 genes: not reported,,,,,,,,,,,,
+Govaere2020,T/NK,29,24,0.4812,0.0082,1,native < 3 genes: not reported,,,,,,,,,,,,
+Govaere2020,Kupffer/Macrophage,24,24,0.3194,0.1281,0,native < 3 genes: not reported,,,,,,,,,,,,
+Govaere2020,Stellate/Fibroblast,29,25,0.5159,0.0042,8,,0.3326,0.0779,0.738,0.4324,0.2459,0.5771,0.178,0.721,0.4365,0.2528,0.57,0.18
+Moylan2014,Hepatocyte,38,62,0.4414,0.0055,0,native < 3 genes: not reported,,,,,,,,,,,,
+Moylan2014,Cholangiocyte,24,62,0.1123,0.6014,18,,-0.0036,0.9866,0.0,0.0421,-0.1105,0.1764,0.305,0.0,0.0532,-0.0648,0.1752,0.219
+Moylan2014,Endothelial,36,62,0.1475,0.3906,1,native < 3 genes: not reported,,,,,,,,,,,,
+Moylan2014,T/NK,29,62,0.2593,0.1743,1,native < 3 genes: not reported,,,,,,,,,,,,
+Moylan2014,Kupffer/Macrophage,24,62,0.1551,0.4691,1,native < 3 genes: not reported,,,,,,,,,,,,
+Moylan2014,Stellate/Fibroblast,29,62,0.1561,0.4187,38,,0.1559,0.4195,0.0,0.1571,0.0807,0.2305,0.484,,,,,
+Pantano2021,Hepatocyte,38,24,0.3073,0.0606,6,,-0.0275,0.8698,0.288,0.2306,0.0085,0.4622,0.028,0.293,0.2426,0.0734,0.4412,0.0
+Pantano2021,Cholangiocyte,24,24,-0.0303,0.8881,2,native < 3 genes: not reported,,,,,,,,,,,,
+Pantano2021,Endothelial,36,24,0.0882,0.6091,2,native < 3 genes: not reported,,,,,,,,,,,,
+Pantano2021,T/NK,29,24,0.2306,0.2288,4,,-0.0849,0.6615,0.032,0.0717,-0.1797,0.334,0.169,0.039,0.1313,-0.115,0.3535,0.084
+Pantano2021,Kupffer/Macrophage,24,24,-0.1551,0.4691,3,,-0.188,0.379,0.027,-0.0808,-0.3761,0.2046,0.266,0.033,-0.0516,-0.3596,0.2596,0.239
+Pantano2021,Stellate/Fibroblast,29,24,0.0112,0.954,5,,-0.0451,0.8164,0.01,-0.0214,-0.2474,0.2277,0.434,0.007,-0.014,-0.227,0.2313,0.405

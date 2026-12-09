@@ -1,0 +1,13 @@
+variant,signature,n_genes,n_unassigned,hepatocyte_genes,cholangiocyte_genes,stellate_genes,chol_stellate_share,expected_share,fold,null_p,genome_unassigned_frac
+MAIN: all nuclei (as 07),Govaere2020,25,0,2,12,8,0.8,0.27203,2.94087,0.0001,0.0
+MAIN: all nuclei (as 07),Moylan2014,62,0,0,18,38,0.90323,0.26254,3.44037,0.0001,0.0
+MAIN: all nuclei (as 07),Pantano2021,24,0,6,2,5,0.29167,0.24597,1.1858,0.38156,0.0
+A: staged MASLD patients only,Govaere2020,25,0,3,10,9,0.76,0.29838,2.54712,0.0001,0.0
+A: staged MASLD patients only,Moylan2014,62,0,0,19,35,0.87097,0.29021,3.00115,0.0001,0.0
+A: staged MASLD patients only,Pantano2021,24,0,6,0,1,0.04167,0.27329,0.15246,0.9994,0.0
+B: per-patient balanced,Govaere2020,25,0,1,11,8,0.76,0.28293,2.68616,0.0001,0.0
+B: per-patient balanced,Moylan2014,62,0,0,18,38,0.90323,0.27376,3.29936,0.0001,0.0
+B: per-patient balanced,Pantano2021,24,0,5,1,2,0.125,0.25619,0.48792,0.9651,0.0
+C: specificity >= 0.4,Govaere2020,25,8,0,9,8,0.68,0.09013,7.54449,0.0001,0.6822
+C: specificity >= 0.4,Moylan2014,62,11,0,16,34,0.80645,0.08709,9.2596,0.0001,0.6822
+C: specificity >= 0.4,Pantano2021,24,15,3,0,1,0.04167,0.07303,0.57055,0.84202,0.6822

@@ -1,0 +1,7 @@
+cell_type,patients,genes_used,spearman_rho,p,mean_score_mild,mean_score_adv,q_BH
+Hepatocyte,38,25,0.596,0.0001,-0.2039,0.2803,0.0005
+Cholangiocyte,24,25,0.3989,0.0535,-0.1209,0.2015,0.0642
+Endothelial,36,25,0.3749,0.0243,-0.1086,0.152,0.0364
+T/NK,29,24,0.4812,0.0082,-0.0865,0.1921,0.0165
+Kupffer/Macrophage,24,24,0.3194,0.1281,-0.0807,0.1344,0.1281
+Stellate/Fibroblast,29,25,0.5159,0.0042,-0.1061,0.1503,0.0125

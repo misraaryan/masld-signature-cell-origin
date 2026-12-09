@@ -1,0 +1,33 @@
+item,value
+nuclei,426
+fraction of atlas,0.00435
+patients contributing,40
+top patient share,PHL1 0.150
+top 3 patients,PHL1:64; PCL18:48; PCL16:41
+disease status of nuclei,NASH w/o cirrhosis:164; end stage:142; Healthy control:70; NASH with cirrhosis:27; NAFLD:23
+detection MKI67 (cycling vs rest),0.298 vs 0.002
+detection TOP2A (cycling vs rest),0.434 vs 0.005
+detection PCNA (cycling vs rest),0.117 vs 0.016
+detection CENPF (cycling vs rest),0.350 vs 0.006
+detection ALB (cycling vs rest),0.913 vs 0.938
+detection CYP2E1 (cycling vs rest),0.596 vs 0.648
+detection PECAM1 (cycling vs rest),0.143 vs 0.094
+detection STAB2 (cycling vs rest),0.305 vs 0.213
+detection PTPRC (cycling vs rest),0.073 vs 0.119
+detection CD3E (cycling vs rest),0.005 vs 0.014
+detection CD163 (cycling vs rest),0.077 vs 0.129
+detection KRT7 (cycling vs rest),0.002 vs 0.028
+detection DCN (cycling vs rest),0.009 vs 0.035
+detection COL1A1 (cycling vs rest),0.007 vs 0.017
+detection ACTA2 (cycling vs rest),0.075 vs 0.054
+profile Spearman r with Hepatocyte,0.792
+profile Spearman r with Cholangiocyte,0.571
+profile Spearman r with Endothelial,0.846
+profile Spearman r with T/NK,0.474
+profile Spearman r with Kupffer/Macrophage,0.465
+profile Spearman r with Stellate/Fibroblast,0.554
+profile Spearman r with B/Plasma,0.462
+UMAP-neighbour share Endothelial,0.755
+UMAP-neighbour share Hepatocyte,0.242
+UMAP-neighbour share Kupffer/Macrophage,0.003
+downstream handling,"excluded from the 7 lineages in 05-07, 09b, 11-14 (kept only in 'Other' of the bulk total in 11)"
