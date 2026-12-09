@@ -2,7 +2,7 @@
 
 Code and results for the paper:
 
-**Published MASLD Fibrosis Signatures Largely Reflect Cholangiocyte and Stellate-Cell Genes: A Single-Nucleus Analysis**
+**Which Cells Do MASLD Fibrosis Signatures Represent? A Single-Nucleus and Machine Learning Analysis**
 Aryan Misra and Yasha Hasija, Department of Biotechnology, Delhi Technological University (2026).
 
 The study asks which liver cell types three published bulk-tissue MASLD fibrosis signatures come from: Govaere 2020 (25 genes), Moylan 2014 (62) and Pantano 2021 (26). It uses a public single-nucleus atlas of 97,963 nuclei from 47 individuals, 38 of them staged MASLD patients (GSE202379). Each gene is placed in two ways:
