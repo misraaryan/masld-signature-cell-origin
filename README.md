@@ -2,7 +2,7 @@
 
 Code and results for the paper:
 
-**Which Cells Do MASLD Fibrosis Signatures Represent? A Single-Nucleus and Machine Learning Analysis**
+**Which Cells Do MASLD Fibrosis Signatures Measure? A Single-Nucleus, Bulk and Machine Learning Analysis**
 Aryan Misra and Yasha Hasija, Department of Biotechnology, Delhi Technological University (2026).
 
 The study asks which liver cell types three published bulk-tissue MASLD fibrosis signatures come from: Govaere 2020 (25 genes), Moylan 2014 (62) and Pantano 2021 (26). It uses a public single-nucleus atlas of 97,963 nuclei from 47 individuals, 38 of them staged MASLD patients (GSE202379). Each gene is placed in two ways:
@@ -32,7 +32,7 @@ Each cell shows the cholangiocyte-plus-stellate share of the signature, with the
 
 **Checks in bulk tissue (216 biopsies, GSE135251):** cell-type fractions were estimated by non-negative least squares against a single-nucleus reference that contains none of the signature genes. Cholangiocyte fraction rises with stage (Spearman rho 0.38). Adjusting for the cholangiocyte and stellate fractions only slightly weakens each signature's link with stage (Govaere rho 0.74 to 0.71; Moylan 0.55 to 0.45), so most of that link reflects changes inside these cells rather than their number alone. Across biopsies, most signature genes co-vary most strongly with cholangiocyte or stellate marker genes (Govaere 84%, Moylan 77%, Pantano 13%; random genes 24%), in agreement with the single-nucleus attribution (Fisher p = 1e-4).
 
-**Ambient RNA:** after DecontX (a Python implementation of the published model, run per sample), the attribution is unchanged, and hepatocyte scores still track stage.
+**Ambient RNA:** after DecontX (a Python implementation of the published model, run per sample), the attribution is unchanged, and hepatocyte scores still track stage. On six libraries (11,382 nuclei) the Python contamination estimates match the original R package celda 1.26 (per-nucleus Spearman 0.98-1.00, median absolute difference at most 0.015; `results/v12/celda_vs_python_theta.csv`).
 
 Full tables are in `results/` and `results/v12/`.
 
@@ -58,6 +58,7 @@ results/                  result tables from scripts 01-10
 results/revision/         result tables from scripts 11-16 (weighted source, nulls, replication checks, classifiers)
 results/v12/              bulk deconvolution, bulk co-expression check, DecontX re-check, patient-level ML, per-gene table
 reference/                genome-wide cell-origin reference used by cell_origin.py
+supplementary/            supplementary figures and tables cited in the paper (Figs S1-S2, Tables S1-S4)
 results/paper_figures/    figures used in the paper
 data/README.md            where to download the public inputs
 ```
@@ -95,6 +96,7 @@ Download the public inputs as described in `data/README.md`. Set the environment
 | 19. Raw vs DecontX summaries and re-check | `18c_stream_summaries.py`, `18d_decontx_recheck.py` | `v12/decontx_*.csv` |
 | 20. Patient-level ML: signature genes vs variable genes | `19_patient_ml.py` | `v12/patient_ml_sig_vs_hvg.csv` |
 | 21. Genome-wide cell-origin reference | `20_build_reference.py` | `reference/cell_origin_reference.csv.gz` |
+| 22. Python DecontX vs R celda on six libraries | `21a_celda_export.py`, `21b_celda_decontx.R` | `v12/celda_vs_python_theta.csv` |
 
 All random steps use seed 0.
 
