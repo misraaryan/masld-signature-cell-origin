@@ -28,16 +28,36 @@ Each cell shows the cholangiocyte-plus-stellate share of the signature, with the
 
 **Within-cell-type scores:** signature scores computed inside hepatocytes track fibrosis stage through genes that hepatocytes barely express.
 
-**Classifiers:** a random forest on the 83 signature genes reaches a patient-level AUC of 0.85 in hepatocytes, against 0.70 with 2,000 variable genes (family-wise permutation p = 0.020).
+**Classifiers:** in one patient-level comparison (38 staged patients, mild F0-2 vs advanced F3-4, logistic regression with nested cross-validation), the 82 Govaere and Moylan genes separate the groups well above chance (hepatocyte pseudobulk AUC 0.88, whole-biopsy pseudobulk 0.84; permutation p = 0.005; 0.85 and 0.82 after DecontX). The 2,000 most variable genes reach 0.77-0.81; the difference is not significant (paired bootstrap 95% CIs include 0). The earlier nucleus-level benchmark of six classifiers across six cell types is kept in `results/` as a supplementary analysis.
 
-Full tables are in `results/`.
+**Checks in bulk tissue (216 biopsies, GSE135251):** cell-type fractions were estimated by non-negative least squares against a single-nucleus reference that contains none of the signature genes. Cholangiocyte fraction rises with stage (Spearman rho 0.38). Adjusting for the cholangiocyte and stellate fractions only slightly weakens each signature's link with stage (Govaere rho 0.74 to 0.71; Moylan 0.55 to 0.45), so most of that link reflects changes inside these cells rather than their number alone. Across biopsies, most signature genes co-vary most strongly with cholangiocyte or stellate marker genes (Govaere 84%, Moylan 77%, Pantano 13%; random genes 24%), in agreement with the single-nucleus attribution (Fisher p = 1e-4).
+
+**Ambient RNA:** after DecontX (a Python implementation of the published model, run per sample), the attribution is unchanged, and hepatocyte scores still track stage.
+
+Full tables are in `results/` and `results/v12/`.
+
+## Use it on your own gene list
+
+`code/cell_origin.py` uses the genome-wide reference in `reference/cell_origin_reference.csv.gz` (29,191 genes; mean expression per cell type, top cell type, specificity, and apportioned bulk share per cell type in both cohorts). It reports where each gene comes from and tests the whole list against expression-matched random genes:
+
+```
+python code/cell_origin.py COL1A1 COL1A2 KRT19 EPCAM ALB
+python code/cell_origin.py --file my_signature.txt --out my_signature_origin.csv
+```
+
+```python
+from cell_origin import cell_origin
+per_gene, summary = cell_origin(["COL1A1", "KRT19", "ALB"])
+```
 
 ## Repository layout
 
 ```
-code/                     numbered pipeline (01-16) and shared helpers (revision_common.py)
+code/                     numbered pipeline (01-20), shared helpers (revision_common.py), DecontX (decontx_py.py), cell_origin.py
 results/                  result tables from scripts 01-10
 results/revision/         result tables from scripts 11-16 (weighted source, nulls, replication checks, classifiers)
+results/v12/              bulk deconvolution, bulk co-expression check, DecontX re-check, patient-level ML, per-gene table
+reference/                genome-wide cell-origin reference used by cell_origin.py
 results/paper_figures/    figures used in the paper
 data/README.md            where to download the public inputs
 ```
@@ -69,6 +89,12 @@ Download the public inputs as described in `data/README.md`. Set the environment
 | 13. Replication with stellate downsampling | `14_replication_downsample.py` | `revision/replication_downsample.csv` |
 | 14. Figure revisions | `15_fig_fixes.py` | `revision/Fig*_rev.pdf` |
 | 15. External bulk null from GSE135251 | `16_external_bulk_null.py` | `revision/external_bulk_null.csv` |
+| 16. Bulk deconvolution and co-expression check (GSE135251) | `17_bulk_deconvolution.py` | `v12/gse135251_*.csv` |
+| 17. Re-load counts and label nuclei for DecontX | `18a_load_label.py`, `18a2_relabel.py` | `qc_labelled.h5ad` |
+| 18. DecontX per sample | `decontx_py.py` | `dx_parts/` |
+| 19. Raw vs DecontX summaries and re-check | `18c_stream_summaries.py`, `18d_decontx_recheck.py` | `v12/decontx_*.csv` |
+| 20. Patient-level ML: signature genes vs variable genes | `19_patient_ml.py` | `v12/patient_ml_sig_vs_hvg.csv` |
+| 21. Genome-wide cell-origin reference | `20_build_reference.py` | `reference/cell_origin_reference.csv.gz` |
 
 All random steps use seed 0.
 
