@@ -1,0 +1,32 @@
+% Fig. 1: workflow (TikZ, single column). Needs \usepackage{tikz} and \usetikzlibrary{positioning,arrows.meta}.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=0.5cm, inner sep=1.8pt, line width=0.5pt},
+  data/.style={box, fill=gray!12},
+  proc/.style={box, fill=blue!8},
+  res/.style={box, fill=orange!15},
+  arr/.style={-{Stealth[length=1.6mm]}, line width=0.5pt},
+  node distance=0.17cm and 0.22cm]
+\node[data, text width=7.9cm] (geo) {\textbf{GSE202379} snRNA-seq: 59 libraries, 47 patients, SAF stage F0--F4 (+ healthy, end-stage)};
+\node[proc, text width=7.9cm, below=of geo] (qc) {QC $\rightarrow$ Scrublet doublets $\rightarrow$ Harmony $\rightarrow$ Leiden $\rightarrow$ marker annotation\\ \textbf{97,963 nuclei, 7 cell types}};
+\node[data, text width=7.9cm, below=of qc] (sig) {Published bulk fibrosis signatures: Govaere 2020 (25), Moylan 2014 (62), Pantano 2021 (26)};
+\node[proc, text width=2.45cm, below=0.3cm of sig.south west, anchor=north west] (loc) {\textbf{A. Source}\\ specificity and apportioned share vs random and fibrosis-gene nulls};
+\node[proc, text width=2.45cm, right=of loc] (amb) {\textbf{B. Within-cell scores}\\ all-gene vs native-gene score $\sim$ stage};
+\node[proc, text width=2.45cm, right=of amb] (clf) {\textbf{C. Patient-level ML}\\ signature vs variable genes, before/after DecontX};
+\node[res, text width=2.45cm, below=of loc] (o1) {Cell-type source, replicated in GSE244832; checked in 216 bulk biopsies};
+\node[res, text width=2.45cm, below=of amb] (o2) {Native-gene scoring; DecontX re-check};
+\node[res, text width=2.45cm, below=of clf] (o3) {Patient AUC, bootstrap CI, permutation $p$};
+\draw[arr] (geo) -- (qc);
+\draw[arr] (qc) -- (sig);
+\draw[arr] (sig.south -| loc.north) -- (loc.north);
+\draw[arr] (sig.south) -- (amb.north);
+\draw[arr] (qc.east) -- ++(0.12,0) |- ([yshift=0.14cm]clf.north) -- (clf.north);
+\draw[arr] (loc) -- (o1);
+\draw[arr] (amb) -- (o2);
+\draw[arr] (clf) -- (o3);
+\end{tikzpicture}
+\caption{Study workflow. Three published bulk-tissue fibrosis signatures are analysed in a single-nucleus atlas of MASLD livers through three comparisons: cell-type source against two nulls (checked in bulk biopsies), within-cell-type scoring and a patient-level classifier comparison.}
+\label{fig:workflow}
+\end{figure}

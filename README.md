@@ -59,9 +59,10 @@ results/revision/         result tables from scripts 11-16 (weighted source, nul
 results/v12/              bulk deconvolution, bulk co-expression check, DecontX re-check, patient-level ML, per-gene table
 results/v16/              bulk deconvolution sensitivity runs (marker number, weighting), DecontX re-check, NNLS marker list, signature x cell-type permutation test, Fig. 4 input
 code/v16/                 scripts for results/v16 and for Figs. 3 and 4 of the current paper
+results/v16/paper_figures/ Figs. 1-4 of the current paper (Fig. 1 as TikZ source; Fig. 2 from 15_fig_fixes.py; Figs. 3-4 from code/v16)
 reference/                genome-wide cell-origin reference used by cell_origin.py
 supplementary/            extra figures and tables (Figs S1-S2, Tables S1-S4); not cited in the current paper
-results/paper_figures/    figures used in the paper
+results/paper_figures/    figures from earlier versions of the paper (current figures are in results/v16/paper_figures/)
 data/README.md            where to download the public inputs
 ```
 
@@ -99,6 +100,11 @@ Download the public inputs as described in `data/README.md`. Set the environment
 | 20. Patient-level ML: signature genes vs variable genes | `19_patient_ml.py` | `v12/patient_ml_sig_vs_hvg.csv` |
 | 21. Genome-wide cell-origin reference | `20_build_reference.py` | `reference/cell_origin_reference.csv.gz` |
 | 22. Python DecontX vs R celda on six libraries | `21a_celda_export.py`, `21b_celda_decontx.R` | `v12/celda_vs_python_theta.csv` |
+| 23. Bulk deconvolution sensitivity (marker number, weighting) and co-expression | `v16/run_script17_sensitivity.sh` | `v16/script17_sensitivity/` |
+| 24. NNLS marker list and its overlap with the bulk data | `v16/markers.py`, `v16/inbulk.py` | `v16/nnls_markers_50.csv` |
+| 25. Signature x cell-type chi-square with label permutation | `v16/chi.py` | `v16/signature_chisq_permutation.csv` |
+| 26. DecontX re-check (re-run; log keeps the printed contamination figures) | `18d_decontx_recheck.py` | `v16/script18d_rerun/` |
+| 27. Figs. 3 and 4 of the current paper | `v16/fig3.py`, `v16/fig4.py` | `v16/paper_figures/` |
 
 All random steps use seed 0.
 
