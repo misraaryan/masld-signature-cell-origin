@@ -1,0 +1,36 @@
+bulk (41089, 216); markers 350, in bulk 291; signature genes excluded from reference: 108
+median per-sample fit Spearman 0.494
+mean fractions: {'Hepatocyte': 0.775, 'Cholangiocyte': 0.0, 'Endothelial': 0.064, 'T/NK': 0.019, 'Kupffer/Macrophage': 0.08, 'Stellate/Fibroblast': 0.016, 'B/Plasma': 0.047}
+by F:
+     Hepatocyte  Cholangiocyte  ...  B/Plasma  CholStel
+F                               ...                    
+0.0       0.785            0.0  ...     0.029     0.015
+1.0       0.784            0.0  ...     0.027     0.015
+2.0       0.759            0.0  ...     0.055     0.016
+3.0       0.775            0.0  ...     0.064     0.017
+4.0       0.770            0.0  ...     0.073     0.020
+
+[5 rows x 8 columns]
+  Hepatocyte             rho vs F -0.057 p 4.1e-01
+  Cholangiocyte          rho vs F +nan p nan
+  Endothelial            rho vs F -0.250 p 2.0e-04
+  T/NK                   rho vs F +0.030 p 6.6e-01
+  Kupffer/Macrophage     rho vs F -0.106 p 1.2e-01
+  Stellate/Fibroblast    rho vs F +0.196 p 3.9e-03
+  B/Plasma               rho vs F +0.291 p 1.4e-05
+  CholStel               rho vs F +0.196 p 3.9e-03
+     signature  n_genes  rho_F  p_F  prho_F_adj_cholstel  p_adj_cholstel  prho_F_adj_all  p_adj_all  R2_score_by_fractions  rho_compexpected_vs_observed  rho_compexpected_vs_F
+0  Govaere2020       25  0.740  0.0                0.748             0.0           0.716        0.0                  0.439                         0.423                  0.275
+1   Moylan2014       62  0.549  0.0                0.545             0.0           0.504        0.0                  0.456                         0.507                  0.160
+2  Pantano2021       23  0.384  0.0                0.335             0.0           0.356        0.0                  0.608                         0.647                  0.036
+  marker score Hepatocyte             rho vs F -0.117
+  marker score Cholangiocyte          rho vs F +0.448
+  marker score Endothelial            rho vs F -0.085
+  marker score T/NK                   rho vs F +0.148
+  marker score Kupffer/Macrophage     rho vs F -0.070
+  marker score Stellate/Fibroblast    rho vs F +0.024
+  marker score B/Plasma               rho vs F +0.283
+     signature  rho_F  prho_adj_markerCS    p  prho_adj_markerAll  R2_score_by_markerCS  rho_score_vs_markerCS
+0  Govaere2020  0.740              0.705  0.0               0.682                 0.440                  0.622
+1   Moylan2014  0.549              0.467  0.0               0.433                 0.671                  0.808
+2  Pantano2021  0.384              0.350  0.0               0.350                 0.493                  0.624

@@ -1,0 +1,35 @@
+staged 38
+                     median   mean
+z                                 
+B/Plasma              0.024  0.085
+Cholangiocyte         0.098  0.153
+Endothelial           0.113  0.160
+Hepatocyte            0.033  0.048
+Kupffer/Macrophage    0.100  0.179
+Other                 0.045  0.090
+Stellate/Fibroblast   0.096  0.158
+T/NK                  0.131  0.190
+hepatocyte contamination vs F SignificanceResult(statistic=np.float64(0.31752950734126), pvalue=np.float64(0.05206438096782919))
+Govaere2020: median share of hepatocyte counts removed 0.144; genome median 0.043
+Moylan2014: median share of hepatocyte counts removed 0.536; genome median 0.043
+Pantano2021: median share of hepatocyte counts removed 0.218; genome median 0.043
+    counts    signature   n  argmax_cs  null_argmax  p_argmax  pooled_share_cs  null_share  p_share  pooled_share_hep
+0      raw  Govaere2020  25     0.8800       0.2599    0.0001           0.3491      0.0959   0.0001            0.3423
+1      raw   Moylan2014  62     0.9194       0.2532    0.0001           0.4958      0.0958   0.0001            0.2117
+2      raw  Pantano2021  24     0.2500       0.2395    0.5312           0.1224      0.0899   0.0959            0.3823
+3  decontX  Govaere2020  25     0.8800       0.2631    0.0001           0.3869      0.0967   0.0001            0.3236
+4  decontX   Moylan2014  62     0.9194       0.2575    0.0001           0.5625      0.0973   0.0001            0.1622
+5  decontX  Pantano2021  24     0.2917       0.2439    0.3657           0.1285      0.0899   0.0900            0.3614
+     counts    signature              genes   n     rho       p
+0       raw  Govaere2020                all  25  0.6264  0.0000
+1       raw  Govaere2020  hepatocyte-native   1     NaN     NaN
+2       raw   Moylan2014                all  62  0.5528  0.0003
+3       raw   Moylan2014  hepatocyte-native   0     NaN     NaN
+4       raw  Pantano2021                all  24  0.3694  0.0225
+5       raw  Pantano2021  hepatocyte-native   6 -0.0391  0.8157
+6   decontX  Govaere2020                all  25  0.6082  0.0001
+7   decontX  Govaere2020  hepatocyte-native   1     NaN     NaN
+8   decontX   Moylan2014                all  62  0.5605  0.0003
+9   decontX   Moylan2014  hepatocyte-native   0     NaN     NaN
+10  decontX  Pantano2021                all  24  0.4628  0.0034
+11  decontX  Pantano2021  hepatocyte-native   6 -0.0361  0.8294

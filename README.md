@@ -2,7 +2,7 @@
 
 Code and results for the paper:
 
-**Which Cells Do MASLD Fibrosis Signatures Measure? A Single-Nucleus, Bulk and Machine Learning Analysis**
+**Cell-Type Origin of Three Published MASLD Fibrosis Gene Signatures: Single-Nucleus Attribution with Replication and Bulk-Cohort Checks**
 Aryan Misra and Yasha Hasija, Department of Biotechnology, Delhi Technological University (2026).
 
 The study asks which liver cell types three published bulk-tissue MASLD fibrosis signatures come from: Govaere 2020 (25 genes), Moylan 2014 (62) and Pantano 2021 (26). It uses a public single-nucleus atlas of 97,963 nuclei from 47 individuals, 38 of them staged MASLD patients (GSE202379). Each gene is placed in two ways:
@@ -57,8 +57,10 @@ code/                     numbered pipeline (01-20), shared helpers (revision_co
 results/                  result tables from scripts 01-10
 results/revision/         result tables from scripts 11-16 (weighted source, nulls, replication checks, classifiers)
 results/v12/              bulk deconvolution, bulk co-expression check, DecontX re-check, patient-level ML, per-gene table
+results/v16/              bulk deconvolution sensitivity runs (marker number, weighting), DecontX re-check, NNLS marker list, signature x cell-type permutation test, Fig. 4 input
+code/v16/                 scripts for results/v16 and for Figs. 3 and 4 of the current paper
 reference/                genome-wide cell-origin reference used by cell_origin.py
-supplementary/            supplementary figures and tables cited in the paper (Figs S1-S2, Tables S1-S4)
+supplementary/            extra figures and tables (Figs S1-S2, Tables S1-S4); not cited in the current paper
 results/paper_figures/    figures used in the paper
 data/README.md            where to download the public inputs
 ```
